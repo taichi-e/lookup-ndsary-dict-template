@@ -1,0 +1,6 @@
+AFTR    DS-LiteでIPv4パケットを終端するトンネル終端装置。Address Family Transition Router。
+CRC     Cyclic Redundancy Check。誤り検出方式の一種。Hamming weight と関係する。
+DS-Lite IPv6網上のIPv4接続方式。AFTRを通してNAPTされる。
+transix NTT-MEが提供するIPoE接続サービス。DS-LiteのAFTR利用方式などが特徴。
+JANOG   Japan Network Operators' Group。日本のネットワーク技術者コミュニティ。
+AF_INET IPv4プロトコルファミリ。socketのパラメータとして利用。
